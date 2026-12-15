@@ -1,0 +1,136 @@
+case_id,organization,type,reason
+C-32,Seven-Eleven Japan,excluded,Inclusion rule 4: grade D from one publisher; second-source search found only rewrites of the Nikkei report
+C-36,Microsoft,excluded,Inclusion rule 4: grade D from one publisher; only relays of the Bloomberg report
+F-05,Kerala Motor Vehicles Department,excluded,Inclusion rule 4: grade D from one publisher (Onmanorama); other pages blocked
+F-14,Afore XXI Banorte (Mexico),excluded,Inclusion rule 4: grade D from one publisher; Banorte PDF and other pages unreachable
+G-15,Agate CPA,excluded,Inclusion rule 4: one article (Journal of Accountancy); other pages restate it
+G-16,One Stop CPA,excluded,Inclusion rule 4: one article (Journal of Accountancy); other pages restate it
+G-17,High Rock Accounting,excluded,Inclusion rule 4: one article (Journal of Accountancy)
+I-13,NextEra Energy,excluded,Inclusion rule 4: POWER Magazine only; PYMNTS copies it
+J-05,Burger King (Restaurant Brands International),excluded,Inclusion rule 4: Nation's Restaurant News and Restaurant Business are one publisher; others rework the same report
+J-28,Upper Darby School District (Pennsylvania),excluded,Inclusion rule 4: CBS Philadelphia only
+J-29,Credit Union of Colorado,excluded,Inclusion rule 4: American Banker only (text read from the vendor's republication)
+J-39,Tata Motors,excluded,Inclusion rule 4 and weak: one secondary article citing the annual report; figure may belong to JLR or the vendor
+K-10,Israel Ministry of Education,excluded,Inclusion rule 4: Ynetnews only
+D-40,Services Australia (Robodebt),excluded,"Window: the Robodebt scheme ended in 2019, before 1 January 2021"
+D-37,Meta Platforms,excluded,"Scope: use of user data to train AI, not AI used on the organization's own work"
+D-39,SCHUFA Holding AG,excluded,Scope: SCHUFA sells scoring to others (vendor)
+E-29,Tesla,excluded,Scope: Tesla Autopilot is a product sold to consumers (vendor)
+E-02,Royal Wolverhampton NHS Trust,excluded,Attribution: the AI triage belongs to another trust (UHB); re-attribute or exclude
+F-21,Saudi Aramco,excluded,Unit: Aramco figure covers 200+ solutions (portfolio claim)
+F-22,Cigna,excluded,"Outcome rule 5: pleading-stage ruling on allegations only, no outcome on record"
+F-23,State Farm,excluded,"Outcome rule 5: pleading-stage ruling on allegations only, no outcome on record"
+L-04,Humana,excluded,Outcome rule 5: everything on nH Predict is plaintiffs' allegation recited at the motion stage
+H-04,Sage Group,excluded,Scope: Sage Copilot is a product feature sold to customers (vendor)
+H-05,Figma,excluded,Scope: Figma Make Designs is a product feature sold to customers (vendor)
+H-10,Opendoor,excluded,"Outcome rule 5 and scope: securities settlement about investor statements, no practice evidence"
+H-37,Ryanair,excluded,Outcome rule 5: the regulator's inquiry is open; no outcome on record
+I-17,Skanska USA,excluded,"Outcome rule 5: launch release only, no result or withdrawal"
+L-28,MGM Resorts International,excluded,Outcome rule 5: pleading-stage antitrust ruling (dismissal affirmed); MGM not named in the readable text of the opinion
+L-29,Caesars Entertainment,excluded,"Outcome rule 5: appeal reversing a dismissal; facts as alleged, no finding"
+M-17,"Greenville Electric Utility System (GEUS), Texas",excluded,Inclusion rule 4: APPA only (the backup is the same article)
+M-05,Ford Motor Company (BlueCruise),excluded,"Scope: BlueCruise is a driver-assistance product sold to consumers (vendor), consistent with E-29 Tesla"
+E-32,City of Chicago,duplicate,"Same work as E-04 (City of Chicago ShotSpotter); keep one (E-32 has the 2024 end-of-contract release, E-04 the Inspector General report)"
+E-17,K&L Gates LLP,duplicate,Same filing as C-11 (Lacey v. State Farm); count once
+K-19,Birmingham Community Leisure Trust Limited,folded into C-10,One regulator action about one system across Serco Leisure and the leisure trusts
+K-20,Bolton Community Leisure Limited,folded into C-10,One regulator action about one system across Serco Leisure and the leisure trusts
+K-21,Maidstone Leisure Trust,folded into C-10,One regulator action about one system across Serco Leisure and the leisure trusts
+K-22,More Leisure Community Trust,folded into C-10,One regulator action about one system across Serco Leisure and the leisure trusts
+C-42,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+C-34,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+C-45,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+C-47,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+D-03,,not collected,"out of scope: the AI use was by a freelancer working for King Features (Hearst); the Sun-Times says the section was inserted without its editorial review, so the organization did not itself use AI on its work"
+D-04,,not collected,"out of scope: MARVEL and PROTECTOR were EU-funded research projects (research prototypes), not AI used in the Comune's own operations"
+D-09,,not collected,"out of scope: Stack Overflow banned users' ChatGPT-generated answers; it did not itself use AI on its own work, so there is no own-use case."
+D-14,,not collected,"out of scope: Agmatix sells its generative AI field-trial data tools to agricultural customers (the AWS post is a vendor story about its own product), so it is a vendor selling AI to others, not its own use of AI on real work"
+D-17,,not collected,"out of scope: PretorIA (Corte Constitucional de Colombia). The Dejusticia/Derechos Digitales report (retrieved) calls it 'an artificial intelligence project under development' and says that although it was in its last development phase, 'no deployment was projected with the current functionalities until 2021'; the court president said 'We are training the system'. No retrieved dated record of use on real tutela selection or of any result; classifier built with regular expressions and rules. Official court release not found. Spent 9 calls."
+D-29,,not collected,out of scope: Progradum is an HR software company and the AI resume tool is its product piloted with client companies (vendor selling AI to others); page states no results beyond a prototype and training sessions
+D-31,,not collected,"out of scope: EYYA is a vendor selling its TRACK computer vision system to rail operators; the depot pilot is a customer deployment of a vendor's product, not the organization's own use"
+D-32,,not collected,"out of scope: levelbuild is a software vendor embedding Google Cloud AI search in a product sold to its customers, and the cited figures are a Google Cloud vendor story"
+D-36,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+E-05,,not collected,"out of scope: the RCMP's use of Clearview AI ran from October 2019 and ended by July 2020 when Clearview stopped offering its service in Canada (OPC special report), so it was not running on or after 1 January 2021"
+E-14,,not collected,"out of scope: Eversight is an AI pricing product Instacart sells to retail partners, who ran the item price tests; a vendor's sale of AI to others. Instacart's only retrieved statement is that it ended the tests (CBS News, 22 Dec 2025)."
+E-24,,not collected,"could not be documented: searches (3) found no public record of a NAV fraud risk prediction model, only Datatilsynet's report on NAV's sick-leave prediction model (different work) and the unrelated EEA benefit prosecution scandal and data-security fine; seed claim unsupported"
+E-27,,not collected,"duplicate of E-08 (same agency, Försäkringskassan, same machine-learning fraud-risk model)"
+E-28,,not collected,"out of scope: Unity's Audience Pinpointer is an ad-targeting product sold to advertisers (a vendor selling AI to others), and the evidence is a revenue-impact disclosure about that product rather than the organization's own use of AI on its own work"
+E-38,,not collected,"no outcome record found within limits: Receita Federal Balanco Anual 2025 (retrieved, 164 pp) says AI in tax litigation is at different stages of development with an internal build plus a market-tool pilot and gives no result figure; the seed's Sisam enforcement work has no accuracy or result figure in the primary report, and one search found none either (only an academic note that a hit rate exists, figure cut off)."
+F-01,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+F-11,,not collected,blocked: casestudies.com (bot-challenge page 'One moment please'; archive.org copy also returned no usable page). The 40% to 17% sepsis figure is vendor-reported and a search found no independent confirmation.
+F-13,,not collected,"not documentable: the cited Daily Star article contains no chatbot or halved-response-time claim for Grameenphone (only generic mentions of AI adoption and the Ericsson partnership), and two searches found no Grameenphone source for it."
+F-19,,not collected,"duplicate of E-35 (Supremo Tribunal Federal, VICTOR AI, batch04)"
+F-35,,not collected,"insufficient evidence: ClinicalTrials.gov record (NCT03655626, 32,003 patients, sequential rollout, completed) reports no results; the backup Duke scholars record is a 2025 Summa Health reproducibility study of the model, not Duke's own deployment outcome. One search found no Duke outcome paper."
+G-01,,not collected,"out of scope: Tools for Humanity's product (World ID iris-scan verification) is itself the AI system sold as a service; it is a vendor, not own use of AI on real work"
+G-02,,not collected,out of scope: Scatter Lab's product IS the AI (Lee Luda consumer chatbot app); vendor
+G-03,,not collected,out of scope: Motional's product is the self-driving robotaxi itself; vendor
+G-04,,not collected,out of scope: TuSimple's product is the self-driving truck technology itself; vendor
+G-05,,not collected,out of scope: Embark's product is the self-driving truck technology itself; vendor
+G-06,,not collected,"out of scope: MkulimaScore360 is a Kenyan credit intelligence platform whose product is the scoring, and the AUC 0.846 comes from an FAO-run pilot model evaluation, not the organization's own use on real lending work"
+G-08,,not collected,"out of scope: Wadhwani AI builds and supplies AI tools to governments (the product is the AI, a vendor); the pesticide cut is self-reported"
+G-09,,not collected,out of scope: Strata Project Solutions' product is the Nucleus AI planning platform sold to others (a vendor)
+G-11,,not collected,"out of scope: Cognitiv+ sells AI contract analysis software, so its product is the AI (vendor)"
+G-12,,not collected,out of scope: Multi-X Solutions sells AI-accelerated design validation as its offering (vendor)
+G-13,,not collected,out of scope: Covailent's SMARTlines AI pipe survey product is the AI it sells (vendor)
+G-14,,not collected,blocked: calosba.ca.gov (403) and no archived copy
+G-20,,not collected,"out of scope: the Vooban case study (loaded via archive.org; primary site returned 403) describes web applications and a business-intelligence solution with 90% fewer manual entry errors, 20% process efficiency and 15% labour cost cut, but names no AI system; the ""AI-enabled"" label is not supported by the source"
+G-23,,not collected,"out of scope: the VKS case study describes digital work-instruction software (10 to 15% fewer defective units, 95% first-pass yield) and does not describe an AI system in use; it mentions only that Promark is 'launching its own AI inspection platform, Konnect AI' as a future connection. The AI label comes from the Future Skills Centre summary."
+G-29,,not collected,"out of scope: Asia Economy article (2025-07-09) describes SEMAS-funded smart press equipment with sensors and data collection, preventive maintenance and automated mold setup; it never mentions AI, so no AI use is documented (defect rate 0.8% to 0.2%, output +17% are automation results)"
+G-32,,not collected,out of scope: Taleemabad is an edtech company whose product is the AI lesson plans sold to the ministry; vendor selling AI to others
+G-33,,not collected,"out of scope: Replit's product is the AI coding agent itself; vendor (the incident is its product failing a customer, not own use of AI on its own work)"
+G-36,,not collected,blocked: sec.gov (Redfin 8-K returned the SEC automated-tool block page; archive.org copy also failed). Also no retrieved source shows the RedfinNow pricing model was an AI system.
+H-01,,not collected,"out of scope: eFishery is a vendor of AI smart feeders sold to others (a company whose product IS the AI); fraud audit concerns revenue, not own use of AI"
+H-06,,not collected,"vendor/product is the AI: Argo AI's business was developing self-driving technology to sell as a service, not its own use of AI on separate work (SCOUT scope)"
+H-08,,not collected,vendor/product is the AI: Babylon Health's business was the AI symptom-checker and triage product sold to others (SCOUT scope)
+H-11,,not collected,"Fails scope: ADNOC's half-billion-dollar figure is a portfolio-wide claim across more than 30 AI programs, not one piece of work (JPT, 2024-03-08, retrieved)."
+H-13,,not collected,"Fails scope: Nedbank's R375m annualised value is for the whole Intelligent Hyper Automation strategy (AI, machine learning and RPA across many uses) as one figure (ITWeb, 2026-08-04, retrieved)."
+H-14,,not collected,"No defined outcome: TechCentral only summarises Absa's annual report as AI playing a key role in cybersecurity including fraud detection, with no figure, evaluation or dated result for one piece of work."
+H-15,,not collected,"No outcome: El Peruano (10/10/2023, opinion piece by a consultant) only says a pilot with 154 taxpayers was planned for October; a search found no published pilot results. Also not clearly AI."
+H-17,,not collected,"scope: portfolio-wide claim of about 500 AI solutions across the bank as one figure, not one defined piece of work"
+H-18,,not collected,"scope: Maccabi colorectal-risk evidence (Goshen et al., PMC5379154, co-authored by vendor Medial EarlySign) is a retrospective validation on 2002-2011 data, not use on real work on or after 1 January 2021; no deployment outcome found"
+H-19,,not collected,"scope: portfolio-wide (AI Center products bank-wide, tied to a bank-wide efficiency ratio), not one defined piece of work"
+H-20,,not collected,"unverified: the 10 million personalised interactions figure could not be found in any retrieved primary source (results booklet PDF unreadable, transcript and press release lack it, JSE SENS blocked); the group AI press release is portfolio-wide"
+H-21,,not collected,"No dated outcome result found: the only retrievable sources are law-firm and Thomson Reuters Institute commentary on the SAT 2024 Master Plan, which describes planned machine learning use with no result figure, and no SAT primary document was located within limits."
+H-23,,not collected,"Out of scope: the study is a retrospective evaluation of a CE-marked AI system on 2004 to 2021 screening data (per the Europe PMC abstract); the AI was not used in real operations. PubMed also blocked, abstract read via Europe PMC."
+H-25,,not collected,"Out of scope on date: the Europe PMC abstract of the Lancet Digital Health study gives enrolment 12 December 2018 to 29 March 2020, so use did not run on or after 1 January 2021 per the retrieved record."
+H-28,,not collected,"Fails scope: Summa Health study (Valan et al., npj Digital Medicine 2025, DOI 10.1038/s41746-025-01664-5) is a retrospective external validation of Duke's Sepsis Watch model on 2020-2021 encounter data, not a deployment on real work; also the seed URL s41746-025-02180-2 is the CHUV paper."
+H-29,,not collected,blocked: auntminnie.com (Cloudflare challenge; archive copy returned 404)
+H-34,,not collected,"blocked: news.met.police.uk (Mynewsdesk returns 'Page could not be found' for the given URL; archive.org copy returns the same not-found page; met.police.uk LFR page returned no usable text). Search coverage gives press figures only (962 arrests, 10 false alerts) which would be grade D, so not collected."
+H-35,,not collected,"Fails scope or unsupported: the given GOV.UK primary source is about Consult, not Extract, and names no Southwark trial. The MHCLG/i.AI blog (2025-06-12) describes an 8-week experiment tested on an evaluation set, not use on real work; no source found naming Southwark Council or an ATRS record for Extract."
+H-40,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+I-07,,not collected,"out of scope: Uber Freight's AI logistics network and Insights AI are AI products sold to shippers (vendor of AI to others), and the primary release (GlobeNewswire) is a product launch; also GlobeNewswire direct fetch was Access Denied. Not further collected."
+I-10,,not collected,"no usable unit: the Hospitality Net brief (read via archive) reports the 12.8% GOP PAR gain as Madrid market data, not a result of Minor Hotels' AI, and says the Minor Hotels AI platform targets full deployment within 2026 with no result; direct fetch blocked by Cloudflare."
+I-12,,not collected,Santee Cooper: per POWER (2026-09-03) the Gemini Enterprise financial-modeling tool had not yet been tested in production and the 75% cut is an expectation; the weather model is still being built. Not in real use.
+I-14,,not collected,"Tally Group: Adora AI is a product Tally Group provides to utility retailers' call centers (AI feature sold to customers), so Tally is a vendor under the scope rules; the quoted figures come from a Google Cloud vendor page."
+I-15,,not collected,"Vodafone: the figure (20 weeks to 2 weeks) measures a shared AI development platform (Dora) across 13 markets and many use cases, not one piece of AI work on real operations; portfolio-wide figure, not a unit."
+I-19,,not collected,"out of scope: AGRIST makes and sells agritech harvesting robots to farms, so Azure AI harvest forecasting is a feature of its own product (vendor selling AI-enabled machines), not own use of AI on its own work; no further calls spent"
+I-24,,not collected,"Out of scope: the East Carolina University chatbot randomised trial ran in summer 2018 (messages sent to students intending to enroll fall 2018), before the 1 January 2021 start required; the work was also a research trial by outside academics. WWC rated it as no statistically significant positive findings on enrollment (4,442 students)."
+I-26,,not collected,"scope: AvePoint story is a portfolio of many Copilot use cases (marketing, content, finance, hiring, development) with the 66% figure belonging to marketing production time, not hiring; no single defined unit, and the only source is a vendor story"
+I-28,,not collected,"scope: BCG field experiment ran 758 consultants on 18 constructed realistic tasks, an academic experiment rather than AI used in BCG's own real work; also primary sources (SSRN, INFORMS) blocked (403), HBS working-paper page loaded"
+I-32,,not collected,Duplicate: the same MASAI screening trial (Region Skane / Lund University) is already in batch07/cases.json (L-053).
+I-40,,not collected,"Fails scope: OptETruck is PSA Singapore's system, not a Port of Rotterdam Authority tool; search found no Rotterdam deployment, and the 50 percent figure is PSA Singapore's. The Rotterdam digital report pages are JS-rendered and showed no OptETruck text."
+J-08,,not collected,"fails scope: PG&E EPIC 3.41 report (retrieved from archive; direct pge.com was blocked) is about automated drone dock flights and mentions no AI, machine learning or computer vision; it is a concluded demonstration, and the wildfire camera AI part has no retrieved source"
+J-10,,not collected,fails scope: Rio Tinto autonomous haulage is autonomy not shown to be AI; the seeded iTnews article is dated 16 April 2014 (before 2021) and does not contain the 12 percent or 13 percent figures
+J-19,,not collected,"Out of scope: no defined AI system or piece of work. The record (JoongAng, Daum) says only that KB Kookmin notified 240 call centre staff of closure, citing high AI use; this is a workforce decision, and the AI system and its outcome are not identified."
+J-20,,not collected,"Fails scope and verification: the Microsoft page attributes the 'time-to-market faster by more than 30%' figure to Hanwha Qcells, not POSCO International. For POSCO International it says only that the company 'is reviewing an environment' (a plan, no outcome); it is also a vendor (Microsoft) source."
+J-22,,not collected,"Cannot be documented to a case: BRI's annual report pages are a JS flipbook that did not load (archived copy also empty) and the 2024 annual report (retrieved via banktrack) only lists AI/ML credit scoring and fraud detection as planned or ongoing initiatives, with no BRI-stated result figure; the scoped work bundles three uses (underwriting, anti-fraud, engagement). Only vendor or press figures were found."
+J-23,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+J-25,,not collected,"Fails scope: the only retrievable source (Microsoft Asia, 2026-08-14, quoting a KBank executive) gives a bank-wide programme figure (over 5,000 AI-capable employees, more than 500 employee-led initiatives), i.e. a portfolio-wide claim, not one defined piece of work with a result; the '22 divisions' detail was not on the page"
+J-26,,not collected,"blocked: business.inquirer.net (Cloudflare challenge; archive copy also failed). Also likely out of scope: the headline P1.2 billion is a portfolio-wide figure for many in-house AI investments, not one defined piece of work."
+J-27,,not collected,"Out of scope: announcement of a plan (Microsoft 365 Copilot for 44,000 employees, Aug 2025 partnership); no outcome published in the Star article or in a follow-up search."
+J-35,,not collected,"Fails scope: Innovate UK case study describes a plan to use AI on acoustic field data with deployment still to come, so no outcome exists; plan or intention only. No sources fetched."
+K-01,,not collected,"scope: Hello Digit's product (service sold to consumers) is the automated savings algorithm itself, so the work is the vendor's own product, not internal use of AI on real work; no calls spent"
+K-05,,not collected,"scope: trivago's product is the hotel-ranking and price-comparison algorithm itself (a company whose product or service is the algorithm, and a ranking rule not clearly AI); no calls spent"
+K-18,,not collected,"Fails scope: the Hellenic Police Smart Policing system was never put into operation. The Greek DPA (Decision 45/2025, 31 Dec 2025) ruled that activating it would be unlawful and warned against operationalising it; the only 'pilot phase' reference is in NGO commentary (EDRi/Homo Digitalis), with no documented use on real police checks, and the DPA decision text was not retrieved."
+K-28,,not collected,"Out of scope: Chico Unified approved the roughly $2 million Verkada system in December 2025, but per ChicoSol (via search summary) none of the cameras had been installed when the board on 18 February 2026 switched off the AI features including facial recognition and set up a committee. The AI features never ran on real work, and later May 2026 reports describe moving forward with installation without facial recognition. This is a plan stopped before use, not a deployment with an outcome. Source retrieved: North State Public Radio 19 Feb 2026 (page loads); no further calls spent."
+L-14,,not collected,"out of scope: vendor. X Corp's Grok is an AI product sold to customers (X Premium), and the work is training that product on EU users' posts, so X is an AI vendor rather than an own-use adopter; no further calls spent."
+L-16,,not collected,Duplicate: same organization (CNAF) and same piece of work (family-benefit risk-scoring algorithm) as L-12 in batch11 cases.json
+L-17,,not collected,"Fails scope: Sirius XM's use of AI in screening is only alleged by the plaintiff (Harper v. Sirius XM Radio, E.D. Mich. 2:25-cv-12403) and Sirius XM denies using AI or iCIMS in hiring per secondary reports, so there is no documented own use of an AI system"
+L-19,,not collected,"Fails scope: ABB Genix Copilot is an AI feature of a product ABB sells to industrial customers (vendor), and the only source named is a Microsoft customer story"
+L-22,,not collected,"Fails scope rule: Kuehne+Nagel CHF 100-150 million (about 5% productivity) is a forward-looking target by end of 2027, gross of AI costs, with no realised outcome for a defined piece of work; the official Q2 2026 release (newsroom.kuehne-nagel.com) contains no figure and the call transcript PDF did not load. Plan or intention with no outcome yet is not a case."
+L-26,,not collected,Sources could not be retrieved or did not document the case within the collection limits.
+L-30,,not collected,"4 percent FCR reduction not found in any retrieved Mowi document (March 2025 impact report text mostly unreadable, May 2026 S&P opinion has no figure) and seafood.media would not load; only Global Seafood Alliance trade press retrieved, which gives qualitative results only (record bFCR at Scottish sites, improved growth, reduced feed waste after Akva Observe rollout Oct 2025). One D-grade publisher, no A/B/C: fails inclusion rule 4."
+L-31,,not collected,"No outcome yet: Wadhwani AI's 19 September 2025 announcement of the statewide launch (Kota pilot to 42 districts) states only intentions ('will strengthen early detection'); no result figure, evaluation or Rajasthan-specific outcome found on Wadhwani's site or the CAT program page. Fails 'plan with no outcome yet'."
+L-32,,not collected,"No gradable source: the 300-capabilities claim exists only in LinkedIn posts by VPBank-affiliated individuals (plus partner OneByZero/AWS mention); no VPBank release, annual-report figure or independent publication found, and it is a delivery count, not an outcome."
+M-03,,not collected,"Out of scope as a vendor: Upstart Network's product is the AI underwriting model it licenses to bank and credit-union partners (an AI feature sold to customers), so the monitorship measures a vendor's product, not its own use of AI on real work. No calls spent."
+M-09,,not collected,"Out of scope: the CEPR VoxEU column (retrieved from the archived copy; cepr.org returns a Cloudflare block) says the randomized trial ran on 'Jobs for You (J4U), developed specifically for this study', with jobseekers recruited in collaboration with Swiss public employment services. It was a research platform built by the academics, not SECO's Job-Room algorithm in production, so there is no own-use case for SECO."
+M-21,,not collected,"Thompson Burton PLLC: the LexisNexis page (read from web.archive.org) says only that the firm 'tested Lexis+ AI' and found it useful for summarising documents and drafting; no dated result or figure, and the one ROI remark belongs to a different firm. A vendor feature piece with no outcome is not a case."

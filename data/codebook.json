@@ -1,0 +1,333 @@
+{
+ "name": "The Armstrat AI Proof Index",
+ "version": "1.0",
+ "date": "2026-11-28",
+ "status": "Frozen 28 November 2026 after supervisor sign-off at Gate 1. Any change is a new version with a dated entry in change_log, and no case is scored under two versions.",
+ "unit": "One named organization and one defined piece of work in which an AI system is used with real users or real operations. A portfolio-wide claim (many use cases reported as one figure) is not a unit; the organization may enter with one specific piece of work.",
+ "general_rules": [
+  "Score only from evidence items in the case's evidence file. Never score from memory or general knowledge.",
+  "Every score cites at least one evidence item by its id.",
+  "ND (not disclosed) when the record is silent on a factor. Silence is never scored 0.",
+  "0 requires evidence that the practice was absent or failed.",
+  "1 means asserted in general terms. 2 means described specifically. 3 means specific and backed by a figure, a document or an independent party.",
+  "Where sources conflict, follow the higher evidence grade and say so in the note.",
+  "A claim made only by a vendor about its customer cannot support a score of 3 on its own.",
+  "When in doubt between two scores, choose the lower and explain in the note.",
+  "Score the practices in their latest documented state while the implementation was running. For reversed cases, the reversal is recorded in V1 and the outcome class.",
+  "ND only when no passage bears on the factor at all.",
+  "Where a higher-grade source addresses the same claim as a lower-grade source, the higher grade governs.",
+  "Allegations by a regulator or prosecutor that end in an order, consent decree or settlement are evidence and may support any score; say in the note where they were not admitted. Allegations still being litigated may describe the case but cannot support a score of 0."
+ ],
+ "factors": [
+  {
+   "code": "S1",
+   "area": "Strategy",
+   "group": "practice",
+   "name": "A business number named before the work began",
+   "question": "Was the work aimed at a specific business result, stated before or at launch?",
+   "anchors": {
+    "0": "Evidence that it was launched as an experiment with the technology, or with the technology itself as the goal, and no business result in view.",
+    "1": "A general aim only, such as efficiency, innovation or better service.",
+    "2": "A specific measure named as the aim, such as call handling time, cost per order or time to diagnosis.",
+    "3": "A specific measure with a baseline or a target value stated before or at launch.",
+    "note": "For a trial or evaluation: a stated research question scores 1, outcome measures fixed in advance score 2, a baseline or target value stated in advance scores 3."
+   }
+  },
+  {
+   "code": "S2",
+   "area": "Strategy",
+   "group": "practice",
+   "name": "A named accountable owner",
+   "question": "Did a named person or role in the business answer for the result?",
+   "anchors": {
+    "0": "Evidence that nobody owned it, or that the organization disowned responsibility for what the system did.",
+    "1": "Owned by a function in general terms, such as IT, digital or an innovation team.",
+    "2": "A named executive or named role is identified as responsible.",
+    "3": "A named owner in the business line that uses it, with stated accountability for the result, such as reporting it to the board or carrying it in targets.",
+    "note": "A spokesperson or executive quoted about the work is not an owner. A score of 2 needs a statement that a named person or role is responsible for it."
+   }
+  },
+  {
+   "code": "R1",
+   "area": "Risk and sign-off",
+   "group": "practice",
+   "name": "Human approval where errors matter",
+   "question": "Did a person check or approve the AI's output before it reached a customer, a payment, a record or a decision about someone?",
+   "anchors": {
+    "0": "Evidence that outputs reached customers, records or decisions without an effective check: either no check existed, or a check existed and errors still got through.",
+    "1": "Human oversight asserted in general terms.",
+    "2": "A specific review step described: who or what reviews what, and when. An automated check with stated accuracy thresholds counts.",
+    "3": "A specific review step plus evidence that it works or has limits: override or error rates, escalation rules, or caps on what the system may do alone."
+   }
+  },
+  {
+   "code": "R2",
+   "area": "Risk and sign-off",
+   "group": "practice",
+   "name": "Rules, testing and incident handling",
+   "question": "Was the use governed: tested before launch, covered by rules, and corrected when something went wrong?",
+   "anchors": {
+    "0": "Evidence of a governance failure: launched without testing, warnings ignored, a regulator or court finding against the organization, or no response to known errors.",
+    "1": "General statements only, such as responsible AI principles.",
+    "2": "Specific mechanisms described: a policy, a risk or impact assessment, pre-launch testing, a register entry, or a documented correction after an incident.",
+    "3": "Specific mechanisms plus an external check or publication: an independent audit, a published assessment, regulatory approval or published evaluation results."
+   }
+  },
+  {
+   "code": "D1",
+   "area": "Data",
+   "group": "practice",
+   "name": "Data prepared first",
+   "question": "Was the data the system depends on unified, cleaned or built before or as part of the work?",
+   "anchors": {
+    "0": "Evidence that the data was unfit: wrong, out of date, biased or incomplete data caused errors or harm.",
+    "1": "Data mentioned in general terms.",
+    "2": "Specific data work described: sources consolidated, a knowledge base built, records cleaned, a dataset curated.",
+    "3": "Specific data work with scale or validation: volumes, coverage, or an independent check of data quality."
+   }
+  },
+  {
+   "code": "D2",
+   "area": "Data",
+   "group": "practice",
+   "name": "A standard of correct output",
+   "question": "Was there a defined test of whether the AI's output is right, and was accuracy measured against it?",
+   "anchors": {
+    "0": "Evidence that outputs were not tested against any standard, or that known error rates were ignored.",
+    "1": "Quality or accuracy asserted in general terms.",
+    "2": "A specific test or accuracy measure described.",
+    "3": "An accuracy or error rate published with its method, or a systematic evaluation against a defined standard by an independent party."
+   }
+  },
+  {
+   "code": "T1",
+   "area": "Tools",
+   "group": "practice",
+   "name": "Built into the work",
+   "question": "Was the tool chosen to fit the work and integrated into the systems where that work happens?",
+   "anchors": {
+    "0": "Evidence of poor fit: bolted on, not integrated, worked around by staff, or dropped because it did not fit.",
+    "1": "The tool or vendor is named and nothing more.",
+    "2": "Integration into an existing workflow or system of record is described.",
+    "3": "Integration described with evidence of fit: use inside the core system at volume, or a previous step replaced."
+   }
+  },
+  {
+   "code": "T2",
+   "area": "Tools",
+   "group": "practice",
+   "name": "Cost known",
+   "question": "Did the organization know what the implementation cost and what it returned in money terms?",
+   "anchors": {
+    "0": "Evidence that cost was not controlled or exceeded the value: cost cited as a reason for withdrawal, or losses attributed to it.",
+    "1": "Cost or savings mentioned without a figure.",
+    "2": "A cost figure or a savings figure given.",
+    "3": "Cost and benefit both quantified: a payback, a return, or a cost per unit of work."
+   }
+  },
+  {
+   "code": "P1",
+   "area": "People",
+   "group": "practice",
+   "name": "Training and adoption measured",
+   "question": "Were the people who use it trained, and was their use measured?",
+   "anchors": {
+    "0": "Evidence of low adoption, resistance, or use without training.",
+    "1": "Adoption or training asserted in general terms.",
+    "2": "An adoption figure or a training figure given.",
+    "3": "Adoption measured over time or by group, together with a described training program.",
+    "note": "For tools used by the public, score measured use by the public; training does not apply."
+   }
+  },
+  {
+   "code": "P2",
+   "area": "People",
+   "group": "practice",
+   "name": "The work redesigned",
+   "question": "Was the work itself changed around the AI: steps, roles or handoffs?",
+   "anchors": {
+    "0": "Evidence that AI was added on top with no change to the work, or that roles were cut and then restored because the work had not been redesigned.",
+    "1": "Change to the work asserted in general terms.",
+    "2": "A specific change to steps or roles described.",
+    "3": "The redesign described with a before and after: steps removed, roles changed, or time reallocated to named other work."
+   }
+  },
+  {
+   "code": "V1",
+   "area": "Real use and value",
+   "group": "result",
+   "name": "Lasting use",
+   "question": "Is it in real use, and has it lasted or spread?",
+   "anchors": {
+    "0": "Withdrawn, paused, banned or materially rolled back.",
+    "1": "A pilot or trial only, in use for under twelve months, or current status unclear.",
+    "2": "In production for twelve months or more, or extended beyond the first team or site.",
+    "3": "In production for twelve months or more and extended, with figures for scale."
+   }
+  },
+  {
+   "code": "V2",
+   "area": "Real use and value",
+   "group": "result",
+   "name": "How well the result was measured",
+   "question": "How well was the business result measured, whatever it showed? Record which way it went in result_direction.",
+   "anchors": {
+    "0": "Evidence that no result was measured, or an auditor, regulator or court found the claimed result could not be substantiated.",
+    "1": "A result asserted without a figure.",
+    "2": "A figure without a baseline or a method, or a figure whose attribution to the AI a higher-grade source disputes.",
+    "3": "A figure with a baseline and a method, or a result measured by an independent party."
+   }
+  }
+ ],
+ "score_values": [
+  0,
+  1,
+  2,
+  3,
+  "ND"
+ ],
+ "outcome_classes": [
+  {
+   "code": "Reversed",
+   "rule": "Withdrawn, paused, banned or materially rolled back, or the subject of a court or regulator order or finding about it. Takes priority over the other classes."
+  },
+  {
+   "code": "Proven",
+   "rule": "result_direction Positive, V2 = 3, the evidence for the result is grade A, and the implementation is in production use (V1 of 2 or 3)."
+  },
+  {
+   "code": "Reported",
+   "rule": "result_direction Positive with a figure (V2 of 2 or 3), status Live or Scaled, not meeting the Proven bar, usually because the figures are the organization's own or a vendor's."
+  },
+  {
+   "code": "Unproven",
+   "rule": "Everything else: a trial or pilot not followed by production use whatever it found, a nil, mixed or unmeasured result, a result asserted without a figure, or a result an independent source could not substantiate."
+  }
+ ],
+ "evidence_grades": [
+  {
+   "grade": "A",
+   "name": "Independent and accountable",
+   "includes": "Court and tribunal decisions, regulator orders and findings, public audit reports, official government evaluations, and academic studies by independent researchers that publish their method.",
+   "weight": 1.0
+  },
+  {
+   "grade": "B",
+   "name": "Primary and accountable",
+   "includes": "The organization's own statements with figures made on the record: annual reports, securities filings, earnings calls, official press releases, official registers of AI use.",
+   "weight": 0.85
+  },
+  {
+   "grade": "C",
+   "name": "Interested third party",
+   "includes": "Vendor or partner case studies that name the customer and give figures, and conference talks by the organization.",
+   "weight": 0.6
+  },
+  {
+   "grade": "D",
+   "name": "Reported",
+   "includes": "Press reports that rest on unnamed or secondhand sources, and incident database entries that rest on press.",
+   "weight": 0.4
+  }
+ ],
+ "case_evidence_grade": "The highest grade among the evidence items that support the outcome statement.",
+ "scoring": {
+  "practice_score": "100 x (sum of the scored practice factors S1 to P2) / (3 x number scored). ND factors are left out of both. This is the headline score for a case.",
+  "result_score": "Not used as a score. V1, V2 and result_direction determine the outcome class.",
+  "disclosure": "Number of the twelve factors scored / 12.",
+  "minimum_for_ranking": "At least five practice factors scored, and V1 and V2 scored.",
+  "confidence": "evidence grade weight x recency weight x (0.5 + 0.5 x disclosure). Recency weight is 1.0 when the latest evidence is within 24 months of the edition cut-off and 0.8 otherwise.",
+  "use_of_confidence": "Confidence does not change a case's own score. It sets how much the case counts in every average and comparison. Each finding is also reported with equal weights and with grade A and B cases only."
+ },
+ "fields": {
+  "sector": [
+   "Financial services",
+   "Retail and consumer goods",
+   "Healthcare and life sciences",
+   "Technology and software",
+   "Professional services",
+   "Manufacturing and industrial",
+   "Logistics and transport",
+   "Energy and utilities",
+   "Media and education",
+   "Hospitality, travel and food service",
+   "Public sector",
+   "Real estate, construction and other"
+  ],
+  "function": [
+   "Customer service",
+   "Sales and marketing",
+   "Operations and supply chain",
+   "Finance and accounting",
+   "People and HR",
+   "IT and software",
+   "Legal and compliance",
+   "Research and product",
+   "Clinical or professional delivery",
+   "Public service delivery",
+   "Other"
+  ],
+  "size_band": [
+   "Under 250 employees",
+   "250 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "org_type": [
+   "Company",
+   "Public body",
+   "Non-profit"
+  ],
+  "region": [
+   "North America",
+   "Europe",
+   "Asia-Pacific",
+   "Rest of world"
+  ],
+  "ai_type": [
+   "Generative assistant",
+   "Predictive or decision model",
+   "AI agent",
+   "Computer vision",
+   "Speech",
+   "Rule-based or scripted automation",
+   "Other"
+  ],
+  "build": [
+   "Bought",
+   "Configured",
+   "Built",
+   "Unknown"
+  ],
+  "status": [
+   "Live",
+   "Scaled",
+   "Trial ended",
+   "Paused",
+   "Withdrawn",
+   "Banned or sanctioned",
+   "Unclear"
+  ]
+ },
+ "change_log": [
+  {
+   "version": "1.0",
+   "date": "2026-11-28",
+   "changes": [
+    "Proven requires grade A evidence of a positive result and production use; organization-reported figures are Reported; a trial not followed by production use is Unproven.",
+    "V2 now scores how well the result was measured; the direction of the result is recorded separately (result_direction).",
+    "R1: a human check that existed but let errors through scores 0; an automated check with stated thresholds counts as a check.",
+    "Regulator allegations that end in an order, decree or settlement are evidence, labelled as not admitted where so.",
+    "One piece of work per case; portfolio-wide claims are not a unit.",
+    "Rule-based or scripted automation is in scope only where the organization, a regulator or a court treats it as AI or automated decision-making, and is typed separately.",
+    "Clarifications to S1, S2, P1, ND and source conflicts; the headline case score is the Practice Score over the ten practice factors."
+   ]
+  }
+ ],
+ "result_direction": [
+  "Positive",
+  "Nil or mixed",
+  "Negative",
+  "Not measured"
+ ]
+}
