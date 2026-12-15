@@ -6,7 +6,7 @@ Half report a positive result. One in fourteen measured it properly. Independent
 
 By Abdullah Qureshi and Hashir I. Qureshi. Armstrat Research. Edition one, evidence to 30 November 2026. Online: https://armstrat.com/ai-proof-index/
 
-**Cite as:** Qureshi, A. and Qureshi, H. I. (2027). The AI Proof Index 2027: 333 real AI implementations. What they delivered, and what they can prove. Edition one. Armstrat. https://armstrat.com/ai-proof-index/. DOI: 10.5281/zenodo.25257469
+**Cite as:** Qureshi, A. and Qureshi, H. I. (2026). The AI Proof Index 2027: 333 real AI implementations. What they delivered, and what they can prove. Edition one. Armstrat. https://armstrat.com/ai-proof-index/. DOI: 10.5281/zenodo.25257469
 
 **The data is published under the Creative Commons Attribution 4.0 licence (CC BY 4.0): anyone may reuse it, commercially too, with credit to the AI Proof Index.**
 
